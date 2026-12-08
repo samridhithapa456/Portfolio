@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samridhi Thapa | Software Developer</title>
+<meta name="claude:search" content="Personal portfolio of Samridhi Thapa, a computer science student and aspiring software developer from Dehradun. It lists a featured authentication app with a live demo, a machine learning churn project, smaller projects, skills, internships and contact details. Warm cream, terracotta and sage design with a single light theme, resume download and viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F0;--surface:#FFFFFF;--ink:#30332C;--muted:#727568;--line:#E8E0D4;--accent:#B96F52;--soft:#F3E6DC;--on:#FFFFFF;--a2:#78866B;--grad:linear-gradient(120deg,var(--accent),var(--a2));
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{height:auto;scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit;text-decoration:none}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:54px}
+.logo{font:700 22px var(--serif)}
+.links{display:flex;gap:22px;align-items:center;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--accent)}
+.tbtn{background:none;border:1px solid var(--line);color:var(--ink);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.tbtn:hover{border-color:var(--accent);color:var(--accent)}
+.hero{display:flex;gap:36px;align-items:center;padding:48px 0 44px}
+.av{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--surface);box-shadow:0 0 0 1px var(--line),0 6px 18px rgba(0,0,0,.12);flex:none}
+h1{font:700 clamp(38px,6vw,58px)/1.02 var(--serif);margin:0 0 8px;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.role{font:600 21px var(--serif);color:var(--accent);margin:0 0 10px}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 18px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;gap:8px;align-items:center;padding:9px 20px;border-radius:8px;font-weight:500;font-size:14px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-family:inherit;color:var(--ink)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.btn:hover{border-color:var(--accent)}
+.btn.p:hover{filter:brightness(1.08)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font:700 32px/1.1 var(--serif);margin:0 0 6px}
+h3.t{font:700 22px var(--serif);margin:26px 0 10px}
+.sub{color:var(--muted);margin:0 0 20px;font-size:14.5px}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:32px}
+.about p{margin:0 0 10px;color:var(--muted)}
+.facts{margin:0;padding:0;list-style:none;display:grid;gap:8px;align-content:start;font-size:14px}
+.facts li{padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.facts b{display:block;font-weight:600}.facts span{color:var(--muted);font-size:13px}
+.sk{display:grid;gap:10px}
+.sk div{display:grid;grid-template-columns:130px 1fr;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.sk b{display:flex;gap:8px;align-items:center;font-weight:600;font-size:14px}
+.sk b svg{color:var(--accent)}
+ul.tags{margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.tags li{list-style:none;font-size:12.5px;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--accent);font-weight:500}
+.feat{display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px}
+.feat h4,.ml h4{font:700 22px var(--serif);margin:0 0 4px}
+.feat p,.ml p{margin:0 0 8px;color:var(--muted);font-size:14.5px;max-width:58ch}
+.ml{display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.rows{border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row b{font-weight:600}.row small{display:block;color:var(--muted);font-size:13.5px}
+.row a{color:var(--accent);font-size:13.5px;font-weight:500;display:inline-flex;gap:6px;align-items:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.tl{border-left:1px solid var(--line);padding-left:18px;display:grid;gap:14px;margin-top:12px}
+.tl b{display:block;font-weight:600}.tl span{color:var(--muted);font-size:14px}
+.tl div{position:relative}
+.tl div::before{content:"";position:absolute;left:-23px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+input:focus,textarea:focus{outline:none;border-color:var(--accent)}
+textarea{min-height:100px;resize:vertical}
+.fm{display:grid;gap:10px}
+.cl{display:grid;gap:10px;align-content:start}
+.cl a,.cl div{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:14.5px}
+.cl a:hover{color:var(--accent)}.cl svg{color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:18px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:760px){.hero{flex-direction:column;align-items:flex-start;gap:18px;padding:28px 0}.av{width:104px;height:104px}.about,.two{grid-template-columns:1fr;gap:22px}.links a{display:none}.sk div{grid-template-columns:1fr;gap:6px}}
+@media (prefers-reduced-motion:reduce){h1{animation:none}html{scroll-behavior:auto}}
+
+main{position:relative}
+#pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:var(--grad);z-index:12}
+.blobs{position:absolute;inset:0 0 auto;height:620px;overflow:hidden;z-index:-1;pointer-events:none}
+.blobs i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.28;animation:fl 14s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(40px,50px) scale(1.15)}}@keyframes spin{to{transform:rotate(1turn)}}@keyframes bl{50%{opacity:0}}
+.avw{position:relative;flex:none;width:176px;height:176px;animation:rise .8s ease both}
+.avw::before{content:"";position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(var(--accent),var(--a2),var(--accent));animation:spin 8s linear infinite}
+.avw .av{position:relative;width:100%;height:100%;border:4px solid var(--bg);box-shadow:none}
+h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cur{display:inline-block;width:2px;height:1em;margin-left:3px;vertical-align:-.12em;background:var(--accent);animation:bl 1s steps(1) infinite}
+.btn{transition:transform .2s,border-color .2s,filter .2s}.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--grad);border-color:transparent}
+.stats{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}.st b{display:block;font:700 34px/1 var(--serif);color:var(--accent)}.st span{font-size:13px;color:var(--muted)}
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:12px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mt{display:flex;width:max-content;animation:mq 34s linear infinite}.mq:hover .mt{animation-play-state:paused}
+.mt span{margin-right:10px;font-size:13px;font-weight:500;padding:4px 14px;border-radius:999px;background:var(--soft);color:var(--accent)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}.js .rv.done{transition:transform .25s ease,box-shadow .25s,border-color .25s}
+.feat:hover,.ml:hover,.cert:hover,.row:hover{box-shadow:0 14px 30px rgba(79,70,229,.14)}
+.js .feat.done:hover,.js .ml.done:hover,.js .cert.done:hover{transform:translateY(-4px)}
+.pv{width:230px;flex:none;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}.pv svg{display:block;width:100%;height:auto}
+.pa{fill:var(--accent)}.pb{fill:var(--a2)}.ps{fill:var(--surface)}.pl{fill:var(--line)}.pt{fill:var(--soft)}.pm{fill:var(--muted);opacity:.5}
+.feat>div:nth-child(2),.ml>div:nth-child(2){flex:1;min-width:220px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.cert{padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;display:grid;gap:4px;align-content:start}
+.cert svg{width:28px;height:28px;color:var(--a2);margin-bottom:4px}.cert b{font-weight:600}.cert span{color:var(--muted);font-size:13.5px}
+.rs{display:grid;grid-template-columns:210px 1fr;gap:36px;align-items:center}
+.rp{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(20,22,43,.18);transform:rotate(-2.5deg);transition:transform .4s}.rp:hover{transform:none}
+.links a.on{color:var(--accent)}
+#up{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:11;background:var(--surface);opacity:0;pointer-events:none;transition:opacity .3s}#up.show{opacity:1;pointer-events:auto}
+dialog{width:min(900px,94vw);height:88vh;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:rgba(8,10,24,.65);backdrop-filter:blur(4px)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}.dh div{display:flex;gap:8px;align-items:center}
+dialog iframe{flex:1;width:100%;border:0;background:#fff}.dn{margin:0;padding:8px 14px;font-size:13px;color:var(--muted)}.dn a{color:var(--accent)}
+@media (max-width:760px){.avw{width:128px;height:128px}.pv{width:100%}.rs{grid-template-columns:1fr}.rp{max-width:240px}}
+@media (prefers-reduced-motion:reduce){.blobs i,.avw::before,.mt,.cur{animation:none}.js .rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+<symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 7.5v9M18 11.5c0 4-6 3-12 5"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6.100 7-11.500A7 7 0 0 0 5 9.500C5 14.900 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></symbol>
+<symbol id="ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+<symbol id="dl" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></symbol><symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3.500-7 10-7 10 7 10 7-3.500 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.500 14-1.500 7 5-3 5 3-1.500-7"/></symbol><symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></symbol></defs></svg>
+<div id="pg"></div>
+
+<header><div class="wrap"><nav>
+<a href="#top" class="logo">Samridhi Thapa</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<main id="top">
+<div class="blobs" aria-hidden="true"><i style="left:-6%;top:-40px;width:340px;height:340px;background:var(--accent)"></i><i style="right:-4%;top:90px;width:300px;height:300px;background:var(--a2);animation-delay:-6s"></i></div>
+<div class="wrap hero">
+<div class="avw"><img class="av" src="images/profile.jpg" alt="Samridhi Thapa" width="150" height="150"></div>
+<div>
+<h1><span class="g">Samridhi Thapa</span></h1>
+<p class="role"><span id="ty">Aspiring software developer</span><i class="cur"></i></p>
+<p class="lead">B.Tech Computer Science student from Dehradun. I build responsive web apps with React and Node.js, and I enjoy databases and problem solving.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="resume/Samridhi_Thapa_Resume.pdf" download><svg class="i"><use href="#dl"/></svg>Download resume</a><button class="btn" type="button" data-resume><svg class="i"><use href="#eye"/></svg>View resume</button><a class="btn" href="#contact">Contact me</a></div>
+<div class="stats"><div class="st"><b data-n="4">0</b><span>Internships</span></div><div class="st"><b data-n="3">0</b><span>Job simulations</span></div><div class="st"><b data-n="6">0</b><span>Projects built</span></div></div>
+</div></div>
+<div class="mq" aria-hidden="true"><div class="mt"></div></div>
+
+<section id="about"><div class="wrap about">
+<div><h2>About</h2>
+<p>I’m in my 7th semester of B.Tech in Computer Science, with a diploma in the same field. I want to start my career as a software developer and work on real-world applications.</p>
+<p>I am currently a full stack intern at Cognifyz Technologies, and I have also interned at Vervegen Tech Ltd., Info Bharat Interns (IBI) and Survey of India. I learn best by building and by working with experienced developers.</p></div>
+<ul class="facts">
+<li><b>B.Tech, Computer Science</b><span>7th semester, in progress</span></li>
+<li><b>4 internships</b><span>Full stack, software development and data analysis</span></li>
+<li><b>Dehradun, Uttarakhand</b><span>Open to opportunities</span></li>
+</ul></div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="sk">
+<div><b><svg class="i"><use href="#code"/></svg>Languages</b><ul class="tags"><li>C</li><li>C++</li><li>Python</li><li>Java</li><li>JavaScript</li><li>TypeScript</li></ul></div>
+<div><b><svg class="i"><use href="#globe"/></svg>Web</b><ul class="tags"><li>HTML</li><li>CSS</li><li>React.js</li><li>Tailwind CSS</li><li>Vite</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li></ul></div>
+<div><b><svg class="i"><use href="#db"/></svg>Databases</b><ul class="tags"><li>SQL</li><li>MySQL</li><li>DBMS</li><li>Prisma</li></ul></div>
+<div><b><svg class="i"><use href="#git"/></svg>Tools</b><ul class="tags"><li>Git</li><li>GitHub</li><li>JWT</li></ul></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<h3 class="t">Featured</h3>
+<div class="feat"><div class="pv"><svg viewBox="0 0 230 140" role="img" aria-label="Preview of the sign-in screen"><rect class="pt" width="230" height="140"/><rect class="ps" width="230" height="16"/><circle class="pl" cx="9" cy="8" r="3"/><circle class="pl" cx="19" cy="8" r="3"/><circle class="pl" cx="29" cy="8" r="3"/><rect class="ps" x="55" y="26" width="120" height="104" rx="8"/><rect class="pa" x="75" y="36" width="80" height="8" rx="4"/><rect class="pl" x="68" y="54" width="94" height="14" rx="7"/><rect class="pl" x="68" y="74" width="94" height="14" rx="7"/><rect class="pb" x="68" y="94" width="94" height="14" rx="7"/><rect class="pm" x="85" y="116" width="60" height="5" rx="2.5"/></svg></div><div>
+<h4>My Auth App</h4>
+<p>An authentication app built with TypeScript, deployed and live on Vercel.</p>
+<ul class="tags"><li>TypeScript</li><li>Vercel</li></ul></div>
+<div class="btns"><a class="btn p" href="https://my-auth-app-flame.vercel.app/" target="_blank" rel="noopener"><svg class="i"><use href="#ext"/></svg>Live demo</a><a class="btn" href="https://github.com/samridhithapa456/my-auth-app" target="_blank" rel="noopener"><svg class="i"><use href="#git"/></svg>Code</a></div></div>
+
+<h3 class="t">Machine learning</h3>
+<div class="ml"><div class="pv"><svg viewBox="0 0 230 140" role="img" aria-label="Preview of the churn prediction dashboard"><rect class="pt" width="230" height="140"/><rect class="ps" x="10" y="10" width="130" height="120" rx="8"/><rect class="pa" x="24" y="86" width="14" height="30" rx="3"/><rect class="pb" x="46" y="66" width="14" height="50" rx="3"/><rect class="pa" x="68" y="46" width="14" height="70" rx="3"/><rect class="pb" x="90" y="72" width="14" height="44" rx="3"/><rect class="pa" x="112" y="56" width="14" height="60" rx="3"/><rect class="ps" x="150" y="10" width="70" height="56" rx="8"/><circle cx="185" cy="38" r="16" fill="none" stroke-width="8" style="stroke:var(--line)"/><circle cx="185" cy="38" r="16" fill="none" stroke-width="8" stroke-dasharray="62 100" transform="rotate(-90 185 38)" style="stroke:var(--accent)"/><rect class="ps" x="150" y="74" width="70" height="56" rx="8"/><rect class="pb" x="160" y="86" width="50" height="8" rx="4"/><rect class="pl" x="160" y="102" width="50" height="8" rx="4"/><rect class="pm" x="160" y="116" width="30" height="6" rx="3"/></svg></div><div>
+<h4>Customer churn prediction</h4>
+<p>Predicts which customers are likely to leave, using a Random Forest model with a Streamlit interface.</p>
+<ul class="tags"><li>Python</li><li>Random Forest</li><li>Streamlit</li><li>Jupyter</li></ul></div>
+<a class="btn" href="https://github.com/samridhithapa456/Customer-Churn-Prediction" target="_blank" rel="noopener"><svg class="i"><use href="#git"/></svg>Code</a></div>
+
+<h3 class="t">More projects</h3>
+<div class="rows">
+<div class="row"><div><b>Cognifyz full-stack internship</b><small>Tasks and work from the Cognifyz full-stack internship.</small></div><a href="https://github.com/samridhithapa456/cognifyz-fullstack-internship" target="_blank" rel="noopener"><svg class="i"><use href="#git"/></svg>Code</a></div>
+<div class="row"><div><b>Notes app</b><small>Responsive notes app built with React, TypeScript and Tailwind CSS.</small></div><a href="https://github.com/samridhithapa456/notes-app" target="_blank" rel="noopener"><svg class="i"><use href="#git"/></svg>Code</a></div>
+<div class="row"><div><b>AI daily planner</b><small>Productivity app to create and manage daily tasks.</small></div><a href="https://github.com/samridhithapa456/AI-daily-planner" target="_blank" rel="noopener"><svg class="i"><use href="#git"/></svg>Code</a></div>
+<div class="row"><div><b>Rock paper scissors</b><small>Browser game with random computer moves, live score tracking and result display.</small></div><a href="https://github.com/samridhithapa456/rock-paper-scissors" target="_blank" rel="noopener"><svg class="i"><use href="#git"/></svg>Code</a></div>
+</div></div></section>
+
+<section id="certs"><div class="wrap">
+<h2>Certifications</h2><p class="sub">Job simulations on Forage, plus a hands-on workshop.</p>
+<div class="certs">
+<div class="cert"><svg class="i"><use href="#award"/></svg><b>Software Engineering</b><span>JP Morgan Chase, Dec 2025</span></div>
+<div class="cert"><svg class="i"><use href="#award"/></svg><b>Technology</b><span>Deloitte, Dec 2025</span></div>
+<div class="cert"><svg class="i"><use href="#award"/></svg><b>GenAI Powered Data Analytics</b><span>TATA, Aug 2025</span></div>
+<div class="cert"><svg class="i"><use href="#award"/></svg><b>Business Intelligence using Power BI</b><span>Skill Nation workshop, June 2024</span></div>
+</div></div></section>
+
+<section id="resume"><div class="wrap rs">
+<img class="rp" src="images/resume-preview.jpg" alt="Preview of Samridhi Thapa's resume" width="621" height="877" loading="lazy">
+<div><h2>Resume</h2><p class="sub">A one-page summary of my skills, internships, projects and education.</p>
+<div class="btns"><a class="btn p" href="resume/Samridhi_Thapa_Resume.pdf" download><svg class="i"><use href="#dl"/></svg>Download resume</a><button class="btn" type="button" data-resume><svg class="i"><use href="#eye"/></svg>View online</button></div></div>
+</div></section>
+
+<section id="experience"><div class="wrap two">
+<div><h2>Internships</h2>
+<div class="tl">
+<div><b>Cognifyz Technologies</b><span>Full stack development intern. Ongoing.</span></div>
+<div><b>Info Bharat Interns (IBI)</b><span>Technology intern: software development and data analysis through project-based work.</span></div>
+<div><b>Vervegen Tech Ltd.</b><span>Software development intern: project-based tasks.</span></div>
+<div><b>Survey of India, July 2025</b><span>Geo-referencing and digitization with ArcMap, plus eOffice and digital dispatch training.</span></div>
+</div></div>
+<div><h2>Education</h2>
+<div class="tl">
+<div><b>B.Tech, Computer Science &amp; Engineering</b><span>7th semester, CGPA 7.5 in 3rd year.</span></div>
+<div><b>Diploma, Computer Science &amp; Engineering</b><span>CGPA 8.0.</span></div>
+<div><b>Class 12 and Class 10</b><span>77% and 75%.</span></div>
+</div></div></div></section>
+
+<section id="contact"><div class="wrap two">
+<div><h2>Contact</h2><p class="sub">Want to work together? Send me a message.</p>
+<div class="cl">
+<a href="mailto:thapasamridhi456@gmail.com"><svg class="i"><use href="#mail"/></svg>thapasamridhi456@gmail.com</a>
+<a href="tel:+918923013054"><svg class="i"><use href="#phone"/></svg>+91 89230 13054</a>
+<div><svg class="i"><use href="#pin"/></svg>Dehradun, Uttarakhand</div>
+<a href="https://www.linkedin.com/in/samridhi-thapa-285282295" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg>LinkedIn</a>
+<a href="https://github.com/samridhithapa456" target="_blank" rel="noopener"><svg class="i"><use href="#git"/></svg>GitHub</a>
+</div></div>
+<div class="fm" role="group" aria-label="Contact form">
+<input type="checkbox" id="bot" tabindex="-1" autocomplete="off" style="display:none"><input id="n" placeholder="Your name" aria-label="Your name">
+<input id="e" type="email" placeholder="Your email" aria-label="Your email">
+<textarea id="m" placeholder="Your message" aria-label="Your message"></textarea>
+<button class="btn p" id="send" type="button" style="justify-self:start">Send message</button>
+<small id="st" style="color:var(--muted)" aria-live="polite"></small>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Samridhi Thapa</span><span>Dehradun, India</span></div></footer>
+
+<button class="tbtn" id="up" aria-label="Back to top"><svg class="i"><use href="#up"/></svg></button>
+<dialog id="rm" aria-label="Resume"><div class="dh"><b>Resume</b><div><a class="btn" href="resume/Samridhi_Thapa_Resume.pdf" download><svg class="i"><use href="#dl"/></svg>Download</a><button class="tbtn" id="rc" aria-label="Close resume"><svg class="i"><use href="#x"/></svg></button></div></div><iframe id="rf" title="Resume PDF"></iframe><p class="dn">If the resume does not show here, <a href="resume/Samridhi_Thapa_Resume.pdf" target="_blank" rel="noopener">open it in a new tab</a>.</p></dialog>
+<script>
+(function(){
+var d=document,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.documentElement.classList.add('js');
+var ty=d.getElementById('ty'),rs=['Aspiring software developer','React and Node.js developer','Machine learning explorer','Problem solver'],ri=0,ci=rs[0].length,del=true;
+function tick(){var w=rs[ri],t=del?35:70;ci+=del?-1:1;ty.textContent=w.slice(0,ci);if(del&&ci<=0){del=false;ri=(ri+1)%rs.length;t=300}else if(!del&&ci>=w.length){del=true;t=1800}setTimeout(tick,t)}
+if(!rm)setTimeout(tick,2200);
+var sk=['React','TypeScript','Node.js','Express','Python','Random Forest','Streamlit','SQL','Prisma','Tailwind CSS','Git','JWT','Java','C++','Power BI'];
+d.querySelector('.mt').innerHTML=sk.concat(sk).map(function(x){return '<span>'+x+'</span>'}).join('');
+d.querySelectorAll('[data-n]').forEach(function(e){var n=+e.dataset.n,i=0;if(rm){e.textContent=n;return}setTimeout(function(){var t=setInterval(function(){e.textContent=++i;if(i>=n)clearInterval(t)},260)},700)});
+var els=d.querySelectorAll('section .wrap>*,.row,.cert,.tl>div');
+els.forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=(i%4)*70+'ms'});
+if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){var e=x.target;e.classList.add('in');io.unobserve(e);setTimeout(function(){e.style.transitionDelay='';e.classList.add('done')},1000)}})},{threshold:.1});els.forEach(function(e){io.observe(e)})}
+var pg=d.getElementById('pg'),up=d.getElementById('up'),ls=[].slice.call(d.querySelectorAll('.links a')),ss=ls.map(function(a){return d.querySelector(a.getAttribute('href'))});
+function sc(){var h=d.documentElement,y=h.scrollTop,m=h.scrollHeight-h.clientHeight,c=-1;pg.style.width=(m>0?y/m*100:0)+'%';up.classList.toggle('show',y>600);ss.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<120)c=i});ls.forEach(function(a,i){a.classList.toggle('on',i===c)})}
+addEventListener('scroll',sc,{passive:true});sc();
+up.onclick=function(){scrollTo({top:0,behavior:rm?'auto':'smooth'})};
+var dg=d.getElementById('rm'),fr=d.getElementById('rf');
+d.querySelectorAll('[data-resume]').forEach(function(b){b.onclick=function(){if(!fr.getAttribute('src'))fr.setAttribute('src','resume/Samridhi_Thapa_Resume.pdf');dg.showModal()}});
+d.getElementById('rc').onclick=function(){dg.close()};
+dg.addEventListener('click',function(e){if(e.target===dg)dg.close()});
+})();
+</script>
+<script>
+(function(){
+var r=document.documentElement;
+document.getElementById('send').onclick=function(){
+var KEY='11be3bbe-ff28-4612-9096-b38a102325b1';
+var n=document.getElementById('n').value.trim(),e=document.getElementById('e').value.trim(),m=document.getElementById('m').value.trim(),s=document.getElementById('st'),b=this;
+if(!n||!e||!m){s.textContent='Please fill in your name, email and message.';return}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){s.textContent='Please enter a valid email address.';return}
+b.disabled=true;s.textContent='Sending your message…';
+fetch('https://api.web3forms.com/submit',{
+method:'POST',
+headers:{'Content-Type':'application/json',Accept:'application/json'},
+body:JSON.stringify({
+access_key:KEY,
+name:n,
+email:e,
+message:m,
+subject:'Portfolio message from '+n,
+from_name:'Samridhi Thapa Portfolio',
+botcheck:document.getElementById('bot').checked
+})
+})
+.then(async function(response){
+var data=await response.json().catch(function(){return {}});
+if(!response.ok||!data.success){
+throw new Error(data.message||('Request failed (HTTP '+response.status+').'));
+}
+s.textContent='Your message was accepted by the form service. Please also check Inbox, Promotions and Spam for the email.';
+['n','e','m'].forEach(function(i){document.getElementById(i).value=''});
+})
+.catch(function(err){
+s.textContent='Message could not be submitted: '+(err.message||'Please try again later.')+' You can also email me directly.';
+})
+.then(function(){b.disabled=false});
+};
+})();
+</script>
+</body>
+</html>
